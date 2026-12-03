@@ -10,6 +10,7 @@
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
+| [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kartikye12/PA_JAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
@@ -103,6 +104,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
+| [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
+| [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 ## Prefix Sum
 |  |
 | ------- |
