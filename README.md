@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Kartikye12/PA_JAVA/tree/master/0118-pascals-triangle) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
@@ -108,10 +109,12 @@
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 ## Prefix Sum
