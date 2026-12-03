@@ -12,6 +12,7 @@
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Kartikye12/PA_JAVA/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
 | ------- |
@@ -112,4 +113,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Kartikye12/PA_JAVA/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
