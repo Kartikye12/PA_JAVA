@@ -8,12 +8,14 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Kartikye12/PA_JAVA/tree/master/0118-pascals-triangle) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 ## Dynamic Programming
 |  |
@@ -56,10 +58,12 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Kartikye12/PA_JAVA/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Kartikye12/PA_JAVA/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -95,4 +99,12 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
