@@ -11,6 +11,7 @@
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
+| [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
 | ------- |
@@ -107,4 +108,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
