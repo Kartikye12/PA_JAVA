@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kartikye12/PA_JAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -115,6 +116,7 @@
 | [0027-remove-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kartikye12/PA_JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -123,6 +125,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
@@ -160,4 +163,8 @@
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Kartikye12/PA_JAVA/tree/master/1920-build-array-from-permutation) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
