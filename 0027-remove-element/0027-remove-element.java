@@ -3,11 +3,10 @@ class Solution {
 
         int write = 0;
         for(int read = 0; read < nums.length; read++){
-            if(nums[read] != val){
+            if(nums[read] != val ){
 
-                nums[write] = nums[read];
+                nums[write] = nums[read]; 
                 write++;
-                
             }
         }
 
