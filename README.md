@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0027-remove-element) |
 | [0118-pascals-triangle](https://github.com/Kartikye12/PA_JAVA/tree/master/0118-pascals-triangle) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kartikye12/PA_JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
@@ -68,6 +69,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kartikye12/PA_JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/Kartikye12/PA_JAVA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
@@ -111,6 +113,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0027-remove-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kartikye12/PA_JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
