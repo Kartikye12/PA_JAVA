@@ -19,6 +19,7 @@
 | [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kartikye12/PA_JAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Kartikye12/PA_JAVA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
@@ -133,6 +134,7 @@
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
@@ -143,6 +145,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -172,4 +175,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
