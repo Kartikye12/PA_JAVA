@@ -20,6 +20,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kartikye12/PA_JAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Kartikye12/PA_JAVA/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Kartikye12/PA_JAVA/tree/master/1920-build-array-from-permutation) |
 ## Math
@@ -30,6 +31,7 @@
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kartikye12/PA_JAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -130,6 +132,7 @@
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -155,6 +158,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
