@@ -14,6 +14,7 @@
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
@@ -136,6 +137,7 @@
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -185,4 +187,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
