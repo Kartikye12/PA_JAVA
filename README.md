@@ -34,6 +34,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Kartikye12/PA_JAVA/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/Kartikye12/PA_JAVA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1929-concatenation-of-array) |
+| [1991-find-the-middle-index-in-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1991-find-the-middle-index-in-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Math
 |  |
@@ -168,6 +169,7 @@
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Kartikye12/PA_JAVA/tree/master/1732-find-the-highest-altitude) |
+| [1991-find-the-middle-index-in-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1991-find-the-middle-index-in-array) |
 ## Matrix
 |  |
 | ------- |
