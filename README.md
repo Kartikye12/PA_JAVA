@@ -21,6 +21,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0724-find-pivot-index](https://github.com/Kartikye12/PA_JAVA/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/Kartikye12/PA_JAVA/tree/master/0905-sort-array-by-parity) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kartikye12/PA_JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1207-unique-number-of-occurrences](https://github.com/Kartikye12/PA_JAVA/tree/master/1207-unique-number-of-occurrences) |
@@ -167,6 +168,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Kartikye12/PA_JAVA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Kartikye12/PA_JAVA/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1991-find-the-middle-index-in-array) |
