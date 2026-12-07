@@ -30,6 +30,7 @@
 | [1672-richest-customer-wealth](https://github.com/Kartikye12/PA_JAVA/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Kartikye12/PA_JAVA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Kartikye12/PA_JAVA/tree/master/1929-concatenation-of-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -145,6 +146,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/Kartikye12/PA_JAVA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Kartikye12/PA_JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Kartikye12/PA_JAVA/tree/master/1512-number-of-good-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
