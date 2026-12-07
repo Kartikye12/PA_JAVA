@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Kartikye12/PA_JAVA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Kartikye12/PA_JAVA/tree/master/0066-plus-one) |
@@ -138,6 +139,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Kartikye12/PA_JAVA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Kartikye12/PA_JAVA/tree/master/0217-contains-duplicate) |
