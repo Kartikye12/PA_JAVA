@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kartikye12/PA_JAVA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Kartikye12/PA_JAVA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Kartikye12/PA_JAVA/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Kartikye12/PA_JAVA/tree/master/0066-plus-one) |
@@ -101,6 +102,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Kartikye12/PA_JAVA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Kartikye12/PA_JAVA/tree/master/0020-valid-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Kartikye12/PA_JAVA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Stack
@@ -207,4 +209,8 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0219-contains-duplicate-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Kartikye12/PA_JAVA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
