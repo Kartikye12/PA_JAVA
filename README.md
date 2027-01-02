@@ -110,6 +110,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kartikye12/PA_JAVA/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Kartikye12/PA_JAVA/tree/master/0155-min-stack) |
+| [0234-palindrome-linked-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0234-palindrome-linked-list) |
 | [0901-online-stock-span](https://github.com/Kartikye12/PA_JAVA/tree/master/0901-online-stock-span) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Kartikye12/PA_JAVA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Design
@@ -140,6 +141,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kartikye12/PA_JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Kartikye12/PA_JAVA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Kartikye12/PA_JAVA/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Kartikye12/PA_JAVA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Kartikye12/PA_JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -231,11 +233,13 @@
 | [0141-linked-list-cycle](https://github.com/Kartikye12/PA_JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Kartikye12/PA_JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0148-sort-list) |
+| [0234-palindrome-linked-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Kartikye12/PA_JAVA/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/Kartikye12/PA_JAVA/tree/master/0234-palindrome-linked-list) |
 ## Merge Sort
 |  |
 | ------- |
