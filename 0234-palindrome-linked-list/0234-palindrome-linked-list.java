@@ -1,42 +1,26 @@
 class Solution {
     public boolean isPalindrome(ListNode head) {
 
-        if (head == null || head.next == null) {
-            return true;
+        ArrayList<Integer> list = new ArrayList<>();
+
+        ListNode temp = head;
+
+        while (temp != null) {
+            list.add(temp.val);
+            temp = temp.next;
         }
 
-        // Step 1: Find middle
-        ListNode slow = head;
-        ListNode fast = head;
+        int i = 0;
+        int j = list.size() - 1;
 
-        while (fast != null && fast.next != null) {
-            slow = slow.next;
-            fast = fast.next.next;
-        }
+        while (i < j) {
 
-        // Step 2: Reverse second half
-        ListNode prev = null;
-        ListNode curr = slow;
-
-        while (curr != null) {
-            ListNode next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-
-        // Step 3: Compare both halves
-        ListNode first = head;
-        ListNode second = prev;
-
-        while (second != null) {
-
-            if (first.val != second.val) {
+            if (!list.get(i).equals(list.get(j))) {
                 return false;
             }
 
-            first = first.next;
-            second = second.next;
+            i++;
+            j--;
         }
 
         return true;
